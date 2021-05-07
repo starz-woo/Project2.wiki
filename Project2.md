@@ -7,6 +7,7 @@ TEAM
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;팀원
 ---
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* 2016722055 윤득렬(ryeoly)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* 2016722046 고건영(dtree0520)
 
 소프트웨어 공학 Project2
