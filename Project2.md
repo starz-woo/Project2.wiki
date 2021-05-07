@@ -1,8 +1,8 @@
 TEAM
 ===
-> 팀장
+&nbsp;팀장
 ---
-> > * 2016722076 조현우(Hyunwoo-CHO)
+&nbsp;&nbsp;* 2016722076 조현우(Hyunwoo-CHO)
 
 팀원
 ---
